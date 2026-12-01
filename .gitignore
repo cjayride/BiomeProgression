@@ -1,0 +1,8 @@
+bin/
+obj/
+Environment.props
+*.user
+.vs/
+Package/*.dll
+dist/
+PROGRESS.md

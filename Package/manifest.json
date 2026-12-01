@@ -1,0 +1,9 @@
+{
+  "name": "BiomeProgression",
+  "version_number": "1.0.0",
+  "website_url": "https://github.com/cjayride/BiomeProgression",
+  "description": "Personal boss keys: freeze in Deep North until Fader, burn in Ashlands until Moder, block portals into locked biomes.",
+  "dependencies": [
+    "denikson-BepInExPack_Valheim-5.4.2360"
+  ]
+}
